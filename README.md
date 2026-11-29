@@ -12,7 +12,7 @@
 * **Estadística y Análisis de Datos:** Análisis estadístico aplicado (distribuciones, muestreo, correlación y pruebas de hipótesis), Python (Pandas / Scikit-learn)
 * **Virtualización y Sistemas Operativos:** VirtualBox, VMware, QEMU, Linux (Ubuntu), Windows
 * **Desarrollo Asistido por IA y Entorno:** Vibe Coding con Google Antigravity, GitHub Copilot, VS Code, Dev-C++, LaTeX (Overleaf), Git y GitHub
-* **Hardware y Sistemas Embebidos:** Arduino UNO, Proteus
+* **Hardware, Soporte Técnico y Sistemas Embebidos:** Ensamblaje y mantenimiento de computadoras (nivel básico–intermedio, diagnóstico de componentes y actualización de hardware), Arduino UNO y simulación electrónica en Proteus
 
 ---
 
